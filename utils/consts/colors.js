@@ -1,0 +1,27 @@
+const colors = {
+	black: '#1B1B1E',
+	raisinBlack: '#1E1A1D',
+	white: '#FBFFFE',
+	antiqueWhite: '#FFEEDB',
+	burgundy: '#72063c',
+	burgundyDark: '#5a052f',
+	carmine: '#96031A',
+	carmineDark: '#7A0214',
+	yellow: '#ddb52f',
+	jasmine: '#FFD275',
+	earthYellow: '#E8AE68',
+	chamoisse: '#A57F60',
+	buff: '#E3A587',
+	bloodOrange: '#DB5A42',
+	roseQuartz: '#ADA8B6',
+	raspberryRose: '#A53860',
+	englishViolet: '#4C3B4D',
+	mint: '#61C9A8',
+	mintDark: '#0F7A58',
+	danger: '#D63031',
+	dangerDark: '#B92728',
+	success: '#0F7A58',
+	successDark: '#0F7A58',
+};
+
+export default colors;
